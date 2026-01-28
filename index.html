@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>ARCHIWUM_97</title>
+
+<style>
+body {
+    background: 
+        linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+        url('tlo.jpg') no-repeat center center fixed;
+    background-size: cover;
+
+    color: #ccc;
+    font-family: "Courier New", monospace;
+    text-align: center;
+    letter-spacing: 1px;
+    position: relative;
+    z-index: 1;
+}
+
+/* NOXXO JAKO DUCH W TLE */
+body::after {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url('noxxo.png') no-repeat center center;
+    background-size: 60%;
+    opacity: 0.5;
+    filter: grayscale(100%) contrast(160%);
+    pointer-events: none;
+    z-index: -1;
+}
+
+/* MIGANIE DLA WSZYSTKICH ELEMENTÓW CZERWONYCH */
+@keyframes redBlink {
+    0% { opacity: 1; }
+    25% { opacity: 0.3; }
+    50% { opacity: 1; }
+    75% { opacity: 0.3; }
+    100% { opacity: 1; }
+}
+
+h1 {
+    color: #ff0000;
+    text-shadow: 0 0 8px #ff0000;
+}
+
+.glitch {
+    animation: glitch 0.2s infinite, redBlink 1s infinite;
+    color: #ff0000;
+    text-shadow: 0 0 8px #ff0000;
+}
+
+.glitch-img {
+    display: block;
+    margin: 30px auto;
+    width: 600px;
+    animation: glitch 0.15s infinite, redBlink 0.8s infinite;
+    filter: contrast(160%) grayscale(20%);
+}
+
+
+@keyframes glitch {
+    0% { transform: translate(0,0); opacity: 1; }
+    20% { transform: translate(-2px,1px); opacity: 0.8; }
+    40% { transform: translate(2px,-1px); opacity: 0.9; }
+    60% { transform: translate(-1px,2px); opacity: 0.7; }
+    80% { transform: translate(1px,-2px); opacity: 1; }
+}
+
+.box {
+    border: 1px solid #444;
+    padding: 20px;
+    margin: 30px auto;
+    width: 70%;
+    background: #050505;
+    overflow: hidden;
+}
+
+.wrong {
+    color: #ff0000;
+    text-shadow: 0 0 8px #ff0000;
+    font-weight: bold;
+    animation: redBlink 1s infinite;
+}
+
+a {
+    color: red;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* POWIĘKSZONY MIGAJĄCY NAPIS */
+.blink {
+    animation: blinkText 1s infinite, redBlink 1s infinite;
+    color: #ff0000;
+    text-shadow: 0 0 15px #ff0000;
+    font-weight: bold;
+    font-size: 28px;
+    letter-spacing: 2px;
+    margin-top: 25px;
+}
+
+@keyframes blinkText {
+    0% { opacity: 1; }
+    50% { opacity: 0.2; }
+    100% { opacity: 1; }
+}
+
+/* OBRAZ W TREŚCI (JEŚLI CHCESZ) */
+.hidden-image img {
+    opacity: 0.5;
+    filter: grayscale(100%) contrast(160%);
+    border: 1px solid #222;
+    width: 100%;
+}
+</style>
+</head>
+
+<body>
+
+<img src="logo.png" class="glitch-img">
+
+<div class="box">
+<p>The Huglets commercial from 2003 was not rare.</p>
+<p>It aired regularly during children’s programming.</p>
+<p>Morning blocks. Afternoon reruns. Weekend cartoons.</p>
+
+<p>Nothing about it was supposed to be unusual.</p>
+<p>It introduced a new plush toy:</p>
+
+<p><b>NOXXO</b></p>
+</div>
+
+<p>
+BUT ONE DAY THERE WAS SOMETHING 
+<span class="glitch wrong">WRONG</span>
+</p>
+
+<div class="box" style="text-align: left;">
+<img src="not blinked.png" width="300" height="200"> 
+<img src="blinked.png" width="300" height="200">
+    <p style="max-width: 65%;">
+        When I was a kid, there was this one day I saw an old Huglets commercial, and something about it just didn’t feel right. Noxxo blinked. Its eyelids actually moved.
+    </p>
+
+    <p style="max-width: 65%;">
+        The rest of the toys, the ones that stood in the store afterward… I couldn’t look at them any other way than as living creatures. They were… paralyzed, almost trapped in their own bodies, but I could feel that something was wrong. That commercial… it just won’t leave my head.
+    </p>
+
+    <p class="blink">
+        THAT IS WHY I DEDICATED MY LIFE TO PROVING IT
+    </p>
+
+   
+    </div>
+</div>
+
+<marquee scrollamount="3">
+IT'S ALIVE IT'S ALIVE IT'S ALIVE IT'S ALIVE IT'S ALIVE IT'S ALIVE IT'S ALIVE
+IT'S ALIVE IT'S ALIVE IT'S ALIVE IT'S ALIVE IT'S ALIVE IT'S ALIVE IT'S ALIVE
+IT'S ALIVE IT'S ALIVE IT'S ALIVE IT'S ALIVE IT'S ALIVE IT'S ALIVE IT'S ALIVE
+IT'S ALIVE IT'S ALIVE IT'S ALIVE IT'S ALIVE IT'S ALIVE IT'S ALIVE IT'S ALIVE
+IT'S ALIVE IT'S ALIVE IT'S ALIVE IT'S ALIVE IT'S ALIVE IT'S ALIVE IT'S ALIVE
+IT'S ALIVE IT'S ALIVE IT'S ALIVE IT'S ALIVE IT'S ALIVE IT'S ALIVE IT'S ALIVE
+IT'S ALIVE IT'S ALIVE IT'S ALIVE IT'S ALIVE IT'S ALIVE IT'S ALIVE IT'S ALIVE
+IT'S ALIVE IT'S ALIVE IT'S ALIVE IT'S ALIVE IT'S ALIVE IT'S ALIVE IT'S ALIVE
+IT'S ALIVE IT'S ALIVE IT'S ALIVE IT'S ALIVE IT'S ALIVE IT'S ALIVE IT'S ALIVE
+IT'S ALIVE IT'S ALIVE IT'S ALIVE IT'S ALIVE IT'S ALIVE IT'S ALIVE IT'S ALIVE
+IT'S ALIVE IT'S ALIVE IT'S ALIVE IT'S ALIVE IT'S ALIVE IT'S ALIVE IT'S ALIVE
+IT'S ALIVE IT'S ALIVE IT'S ALIVE IT'S ALIVE IT'S ALIVE IT'S ALIVE IT'S ALIVE 
+</marquee>
+
+<div class="box">
+<p>When I came of age, I took a job at a shadowy organization — a perfect cover to follow any trace I could find. I worked as a janitor. It was ideal: empty hallways at night, silent offices, the perfect chance to watch and wait. It took me three months to learn every corridor, every guard’s routine, every hidden rhythm of the building.
+
+<p>Then, the day came I had been waiting for.</p>
+
+<p>After winding my way through long, twisting corridors, I finally reached the office of the person at the helm of the Huglets project. I rifled through every cabinet, every drawer, every secret compartment I could find. My hands shook with anticipation. But there was… nothing. Absolutely nothing.</p>
+</p>
+<img src="biuro.png" width="300" height="200"> 
+<img src="papers.png" width="300" height="200"> 
+<p>In a fit of rage, I tore through the entire office, sending the computer crashing and papers flying in every direction. And then, as if guided by fate, my eyes fell upon a single document—the one that revealed the truth about Huglets.</p>
+<p>I didn’t get a chance to read it all before the guards found me and dragged me out </p>
+<p>Know this, my friends: the people involved with Huglets operate far beyond the borders of our country. Their reach does not end here.</p>
+<p>
+<span class="glitch wrong">If you ever hear nothing from me and you or if you don't find this page anymore , it means they’ve found me.</span>
+</p>
+<p>Here, I leave you everything I know. Everything I managed to uncover.
+Do not give up, my friends.</p>
+<h1 class="glitch">LET US SEARCH FOR THE TRUTH.</h1>
+
+
+
+
+
+</div>
+
+<p>
+<a href="#">THEY</a> |
+<a href="#">ARE</a> |
+<a href="#">REAL</a>
+</p>
+
+<p style="margin-top:40px; font-size:12px;">
+if you remember more, don't write about it publicly
+</p>
+
+</body>
+</html>
+
+
+
+
